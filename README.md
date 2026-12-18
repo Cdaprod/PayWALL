@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # The One Size Fits All Paywall...sorry folks
 
 Creating a reusable paywall repository is an excellent idea for streamlining your workflow. You can design this repository to be language-agnostic and easily integrable with other projects. Here's how to do it:
